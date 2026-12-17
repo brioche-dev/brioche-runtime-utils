@@ -1,8 +1,9 @@
 use std::{
     io::Write as _,
-    os::unix::fs::{OpenOptionsExt as _, PermissionsExt as _},
+    os::unix::fs::OpenOptionsExt as _,
     path::{Path, PathBuf},
 };
+use walkdir::os::unix::PermissionsExt as _;
 
 const SEARCH_DEPTH_LIMIT: u32 = 64;
 
